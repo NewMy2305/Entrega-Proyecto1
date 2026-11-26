@@ -378,7 +378,7 @@ span {
 
 .banner-reacondicionados img {
 	width: 100%;
-	height: auto;          /* antes 180px + cover: recortaba el texto ("ONADOS") */
+	height: auto;          
 	object-fit: contain;
 }
 
@@ -540,12 +540,12 @@ span {
 .flecha:hover { background: #f5f5f5; }
 
 .flecha-izq {
-  left: 4px;      /* antes -10px: se salía de la sección */
+  left: 4px;      
   display: none;
 }
 
 .flecha-der {
-  right: 4px;     /* antes -10px: se salía de la pantalla y creaba scroll horizontal */
+  right: 4px;     
 }
 
 /* CARRUSEL SERVICIOS */
@@ -1025,7 +1025,7 @@ span {
 
 @media (max-width: 767px) {
 
-	/* Buscador: ocupa toda la fila y el select y el input van en columna */
+	
 	.buscador {
 		flex: 1 1 100%;
 		order: 3;
@@ -1035,7 +1035,7 @@ span {
 
 	.buscador select,
 	.buscador input {
-		flex: none;        /* en columna, flex: 1 aplastaba la altura */
+		flex: none;        
 		width: 100%;
 		min-width: 0;
 		height: 44px;
@@ -1050,19 +1050,19 @@ span {
 		border-bottom: 1px solid #ddd;
 	}
 
-	/* Menú principal: los enlaces bajan de línea si no caben */
+	
 	.main-nav ul {
 		flex-wrap: wrap;
 		justify-content: center;
 	}
 
-	/* Títulos con botón "Ver más": si no caben, el botón baja */
+	
 	.titulo {
 		flex-wrap: wrap;
 		gap: var(--spacing-sm);
 	}
 
-	/* Categorías: las imágenes se adaptan al ancho de la columna */
+	
 	.lista-categorias img {
 		width: 100%;
 		max-width: 110px;
@@ -1070,7 +1070,7 @@ span {
 		aspect-ratio: 1;
 	}
 
-	/* Rejillas de varias columnas pasan a 1 o 2 columnas */
+	
 	.galeria {
 		grid-template-columns: repeat(2, 1fr);
 		gap: 12px;
@@ -1098,7 +1098,7 @@ span {
 	}
 }
 
-/* Tablet: de 600px a 767px, la galería y las novedades a 3 y 2 columnas */
+/* Tablet: de 600px a 767px */
 
 @media (min-width: 600px) and (max-width: 767px) {
 	.galeria {
@@ -1126,8 +1126,7 @@ span {
 /* Tablet grande: a partir de 600px */
 
 @media (min-width: 600px) {
-	/* El banner de reacondicionados se queda en una columna: su imagen es
-	   muy panorámica (1560x250) y en 300px no se leía */
+	
 	.producto-destacado {
 		grid-template-columns: 300px 1fr;
 	}
